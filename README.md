@@ -5,7 +5,7 @@
 **This is where MTILT, and the suite's pitch-class-set work, began.** It is not developed further here.
 
 - **What it tried:** the first public statement of MTILT (Music Technology: Inclusive Learning & Teaching), and two Pure Data patches: `pcs2prime`, which finds a pitch-class set's prime form, and `pcscircle`, which draws the notes on a circle. A first chord dictionary was started here too.
-- **What it led to:** the pitch-class-set work became PickPCS, PitchFold and the theory package of the [Music Suite](https://github.com/Enkerli/music-suite). The chord dictionary grew into the suite's shared dictionary of 172 chord types, which every piece uses. MTILT itself continues in [MTILTprep](https://github.com/Enkerli/MTILTprep) and in the small local model that carries its name.
+- **What it led to:** the pitch-class-set work became PickPCS, PitchFold and the theory package of the [MTILT Suite](https://github.com/Enkerli/mtilt-suite). The chord dictionary grew into the suite's shared dictionary of 172 chord types, which every piece uses. MTILT itself continues in [MTILTprep](https://github.com/Enkerli/MTILTprep) and in the small local model that carries its name.
 - **Why it's parked:** the ideas moved on to the suite. The open "Chord dictionary" pull request is from that early stage.
 
 
